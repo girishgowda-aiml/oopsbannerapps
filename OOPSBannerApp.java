@@ -1,39 +1,66 @@
 /**
  * OOPSBannerApp
  *
- * UC2 - Render OOPS as Banner using Print Statements
- * Displays OOPS in 7-line ASCII banner format
+ * UC3 - Render OOPS as Banner using String.join()
+ * Refactored version of UC2 for better memory efficiency
  *
  * @author Girish Gowda
- * @version 2.0
+ * @version 3.0
  */
 public class OOPSBannerApp {
 
     /**
      * Main method - Entry point of Java application
-     * @param args Command line arguments
      */
     public static void main(String[] args) {
 
         // Line 1
-        System.out.println("  *****  " + "  *****  " + "  ****** " + "  ****** ");
+        System.out.println(String.join(" ",
+                " *****  ",
+                " *****  ",
+                " ****** ",
+                " ****** "));
 
         // Line 2
-        System.out.println(" *     * " + " *     * " + " *     * " + " *       ");
+        System.out.println(String.join(" ",
+                "*     * ",
+                "*     * ",
+                "*     * ",
+                "*       "));
 
         // Line 3
-        System.out.println(" *     * " + " *     * " + " *     * " + " *       ");
+        System.out.println(String.join(" ",
+                "*     * ",
+                "*     * ",
+                "*     * ",
+                "*       "));
 
         // Line 4
-        System.out.println(" *     * " + " *     * " + " ******  " + "  *****  ");
+        System.out.println(String.join(" ",
+                "*     * ",
+                "*     * ",
+                "******  ",
+                " *****  "));
 
         // Line 5
-        System.out.println(" *     * " + " *     * " + " *       " + "       * ");
+        System.out.println(String.join(" ",
+                "*     * ",
+                "*     * ",
+                "*       ",
+                "     *  "));
 
         // Line 6
-        System.out.println(" *     * " + " *     * " + " *       " + "       * ");
+        System.out.println(String.join(" ",
+                "*     * ",
+                "*     * ",
+                "*       ",
+                "     *  "));
 
         // Line 7
-        System.out.println("  *****  " + "  *****  " + " *       " + "  ****** ");
+        System.out.println(String.join(" ",
+                " *****  ",
+                " *****  ",
+                "*       ",
+                " ****** "));
     }
 }
