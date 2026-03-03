@@ -1,21 +1,39 @@
 /**
  * OOPSBannerApp
- * 
- * This program prints "OOPS" to the console.
- * It demonstrates the basic structure of a Java application.
- * 
+ *
+ * UC2 - Render OOPS as Banner using Print Statements
+ * Displays OOPS in 7-line ASCII banner format
+ *
  * @author Girish Gowda
- * @version 1.0
+ * @version 2.0
  */
 public class OOPSBannerApp {
 
     /**
-     * Main method - Entry point of the Java application
+     * Main method - Entry point of Java application
      * @param args Command line arguments
      */
     public static void main(String[] args) {
-        
-        // Print OOPS to console
-        System.out.println("OOPS");
+
+        // Line 1
+        System.out.println("  *****  " + "  *****  " + "  ****** " + "  ****** ");
+
+        // Line 2
+        System.out.println(" *     * " + " *     * " + " *     * " + " *       ");
+
+        // Line 3
+        System.out.println(" *     * " + " *     * " + " *     * " + " *       ");
+
+        // Line 4
+        System.out.println(" *     * " + " *     * " + " ******  " + "  *****  ");
+
+        // Line 5
+        System.out.println(" *     * " + " *     * " + " *       " + "       * ");
+
+        // Line 6
+        System.out.println(" *     * " + " *     * " + " *       " + "       * ");
+
+        // Line 7
+        System.out.println("  *****  " + "  *****  " + " *       " + "  ****** ");
     }
 }
